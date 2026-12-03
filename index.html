@@ -164,6 +164,26 @@
   
   <tr style="vertical-align:left;">
             <td style="padding:20px;width:35%;vertical-align:center">
+              <img src="images/DiRev.png" alt="3DSP" width="100%">
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:center">
+              <a href="https://arxiv.org/pdf/2612.03782" id="3DSP">
+                <papertitle>DiRev: Learning Diagnosis for Iterative Prompt Refinement in Video Generation
+                </papertitle>
+              </a>
+              <br>
+              <strong>Hefei Mei</strong>*, <a href="https://longrongyang.github.io/yanglongrong.github.io/">Longrong Yang</a>*, <a href="https://sshan-zhao.github.io/">Shanshan Zhao</a>†, <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=VZbOk2MAAAAJ">Lunhao Duan</a>, <a href="https://scholar.google.com/citations?user=GlqRHLcAAAAJ&hl=en&oi=ao">Qing-Guo Chen</a>, <a href="https://scholar.google.com/citations?user=uiDNWw0AAAAJ&hl=en&oi=ao">Zhao Xu</a>, <a href="https://scholar.google.com/citations?user=tsKl9GUAAAAJ&hl=en">Weihua Luo</a>, Shengjie Jin, <a href="https://www.cs.cityu.edu.hk/~minjdong/">Minjing Dong</a>
+              <br>
+              <font color="#38b000"><em><strong>Preprint </strong></em></font>
+              <br>
+              <p>
+                We introduce DiRev, which builds supervision from refinement records that link issue reports and prompt revisions to their corresponding videos. For prompt revision, we supervise reasoning traces and revised prompts from selected branches whose final videos pass verification against the original request, and we give greater training weight to revision spans. To broaden diagnostic coverage, we retain reports from all branches and supplement teacher annotations with screened student detections. We apply an adapted Symmetric Cross-Entropy loss to issue content to limit overfitting to false positives. We jointly train a 9B multimodal model for both tasks and then apply diagnostic preference learning with supervised regularization on hard cases. On 100 videos with human-verified reference issues, DiRev achieves a diagnostic F1 of 57.39%, exceeding the teacher's 54.70%. DiRev achieves the highest overall scores with the fewest model calls among the compared iterative methods on FilmBench and T2V-CompBench, using 57.4-90.2% fewer calls on FilmBench. </p>
+            </td>
+          </tr
+  
+  
+    <tr style="vertical-align:left;">
+            <td style="padding:20px;width:35%;vertical-align:center">
               <img src="images/unified_overview2.png" alt="3DSP" width="100%">
             </td>
             <td style="padding:20px;width:75%;vertical-align:center">
@@ -338,11 +358,11 @@
               <td style="padding:20px;width:100%;vertical-align:middle">
                 <heading>Internships</heading>
                 <ul>
-                  <li><em>2026.06 - Present</em>, AI Business / ATH-MaaS, <a href="https://www.alibabacloud.com/en?_p_lc=1&amp;f-8DC992C756BA=&amp;utm_content=se_1023334680" target="_blank">Alibaba Cloud</a>
+                  <li><em>2026.06 - 2026.12</em>, AI Business / ATH-MaaS, <a href="https://www.alibabacloud.com/en?_p_lc=1&amp;f-8DC992C756BA=&amp;utm_content=se_1023334680" target="_blank">Alibaba Cloud</a>
                     <a href="https://www.alibabacloud.com/en?_p_lc=1&amp;f-8DC992C756BA=&amp;utm_content=se_1023334680" target="_blank" aria-label="Alibaba Cloud"><img src="images/alibabacloud.png" alt="Alibaba Cloud" style="height:25px;width:auto;vertical-align:middle;margin-left:6px;"></a>
                     <ul>
                       <li><b>Research</b>: Agentic Video Generation</li>
-                      <li><b>Mentor</b>: Dr. <a href="https://scholar.google.com/citations?user=TFp72vEAAAAJ&amp;hl=en" target="_blank">Shanshan Zhao</a></li>
+                      <li><b>Mentor</b>: Dr. <a href="https://sshan-zhao.github.io/" target="_blank">Shanshan Zhao</a></li>
                     </ul>
                   </li>
                 </ul>
